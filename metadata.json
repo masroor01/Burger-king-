@@ -1,0 +1,12 @@
+{
+  "name": "Burger King - Flame Grilled Ordering",
+  "description": "A high-conversion, performance-optimized digital ordering platform for Burger King, featuring AI personalization and a modern mobile-first design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI Personalization",
+    "Real-time Ordering",
+    "Geofenced Store Selection"
+  ]
+}

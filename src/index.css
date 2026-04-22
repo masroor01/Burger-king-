@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Helvetica Neue", "Inter", sans-serif;
+  --font-sans: "Helvetica Neue", "Inter", sans-serif;
+  
+  --color-bk-red: #D62300;
+  --color-bk-brown: #502314;
+  --color-bk-orange: #FAAF18;
+  --color-bk-tan: #F5EBDC;
+  --color-bk-white: #FFFFFF;
+  
+  --shadow-bk: 0 4px 6px rgba(80, 35, 20, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-bk-tan text-bk-brown font-sans overflow-x-hidden antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display font-black uppercase tracking-tight;
+  }
+}
+
+.bk-card {
+  @apply bg-bk-white rounded-[12px] shadow-bk border border-gray-100;
+}
+
+.bk-button {
+  @apply font-black text-xs uppercase tracking-widest rounded-full transition-transform active:scale-95 px-6 py-3 cursor-pointer;
+}
+
+.btn-red {
+  @apply bg-bk-red text-white hover:bg-bk-red/95 shadow-md;
+}
+
+.price-tag {
+  @apply bg-bk-orange text-bk-brown px-3 py-1 rounded-full font-black text-xs;
+}
